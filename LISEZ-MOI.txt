@@ -1,0 +1,15 @@
+﻿TEYVAT CALC - v0.0.1
+Site de fans non officiel. Les données marquées BETA ne sont pas confirmées et peuvent changer.
+Dossier fabriqué le 18/12/2026.
+
+OUVRIR LE SITE
+  Double-clique sur TeyvatCalc.html. Rien à installer.
+  Garde le dossier « img » à côté de ce fichier : il contient toutes les images.
+
+INTERNET
+  Pas besoin de connexion : textes, calculs et images sont tous dans ce dossier.
+
+TON PROFIL (persos et teams enregistrés)
+  Il est gardé dans le navigateur de chaque appareil, pas dans ce dossier.
+  Pour le transférer : page Paramètres > exporter, copie le fichier sur l'autre appareil,
+  puis Paramètres > importer sur l'autre appareil.
