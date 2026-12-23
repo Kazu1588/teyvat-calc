@@ -1,6 +1,16 @@
 # Teyvat Calc — v0.0.2
 
-Site de fans **en français** pour Genshin Impact : calculateur de dégâts, DPS d'équipe, fiches des personnages, armes, sets d'artefacts et réactions.
+Bienvenue ! Teyvat Calc est un site de fans **en français** pour calculer tes dégâts sur Genshin Impact. Il s'ouvre directement sur ton ordinateur : rien à installer, pas de compte, pas besoin d'internet.
+
+Choisis un personnage, son arme, ses artefacts et son équipe : le site affiche les dégâts de chacune de ses attaques.
+
+## Ce que tu peux faire
+
+- **Calculateur de dégâts** : armes, artefacts, sous-stats, constellations, réactions, bonus des coéquipiers et ennemi.
+- **DPS d'équipe** : additionne les attaques de toute l'équipe sur une rotation.
+- **Teams** : compositions populaires, à ouvrir directement dans le calculateur.
+- **Fiches** : personnages, armes et sets d'artefacts, avec leurs textes en français.
+- **Profil** : enregistre tes persos et tes teams.
 
 ## Utilisation
 
