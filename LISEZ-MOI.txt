@@ -1,6 +1,6 @@
-﻿TEYVAT CALC - v0.0.2
+﻿TEYVAT CALC - v0.0.3
 Site de fans non officiel. Les données marquées BETA ne sont pas confirmées et peuvent changer.
-Dossier fabriqué le 23/12/2026.
+Dossier fabriqué le 26/12/2026.
 
 OUVRIR LE SITE
   Double-clique sur TeyvatCalc.html. Rien à installer.

@@ -1,4 +1,4 @@
-# Teyvat Calc — v0.0.2
+# Teyvat Calc — v0.0.3
 
 Bienvenue ! Teyvat Calc est un site de fans **en français** pour calculer tes dégâts sur Genshin Impact. Il s'ouvre directement sur ton ordinateur : rien à installer, pas de compte, pas besoin d'internet.
 
@@ -14,7 +14,7 @@ Choisis un personnage, son arme, ses artefacts et son équipe : le site affiche 
 
 ## Utilisation
 
-1. Télécharger **TeyvatCalc-v0.0.2.zip** dans la [dernière version](https://github.com/Kazu1588/teyvat-calc/releases/latest) (rubrique « Assets »), puis le décompresser.
+1. Télécharger **TeyvatCalc-v0.0.3.zip** dans la [dernière version](https://github.com/Kazu1588/teyvat-calc/releases/latest) (rubrique « Assets »), puis le décompresser.
 2. Double-cliquer sur **TeyvatCalc.html**. Rien à installer, pas besoin d'internet.
 3. Garder le dossier `img` à côté de `TeyvatCalc.html`.
 
