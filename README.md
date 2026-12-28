@@ -1,28 +1,33 @@
-# Teyvat Calc — v0.0.3
+# Teyvat Calc — v0.1.0
 
-Bienvenue ! Teyvat Calc est un site de fans **en français** pour calculer tes dégâts sur Genshin Impact. Il s'ouvre directement sur ton ordinateur : rien à installer, pas de compte, pas besoin d'internet.
+Bienvenue ! Teyvat Calc est une application Windows de fans, **en français**, pour calculer tes dégâts sur Genshin Impact. Un seul fichier à télécharger et à ouvrir : rien à installer, pas de compte, pas besoin d'internet.
 
-Choisis un personnage, son arme, ses artefacts et son équipe : le site affiche les dégâts de chacune de ses attaques.
+Choisis un personnage, son arme, ses artefacts et son équipe : l'appli affiche les dégâts de chacune de ses attaques.
 
 ## Ce que tu peux faire
 
 - **Calculateur de dégâts** : armes, artefacts, sous-stats, constellations, réactions, bonus des coéquipiers et ennemi.
-- **DPS d'équipe** : additionne les attaques de toute l'équipe sur une rotation.
+- **DPS d'équipe** : additionne les attaques de toute l'équipe sur une rotation, que tu peux écrire toi-même.
 - **Teams** : compositions populaires, à ouvrir directement dans le calculateur.
 - **Fiches** : personnages, armes et sets d'artefacts, avec leurs textes en français.
 - **Profil** : enregistre tes persos et tes teams.
 
-## Utilisation
+## Télécharger
 
-1. Télécharger **TeyvatCalc-v0.0.3.zip** dans la [dernière version](https://github.com/Kazu1588/teyvat-calc/releases/latest) (rubrique « Assets »), puis le décompresser.
-2. Double-cliquer sur **TeyvatCalc.html**. Rien à installer, pas besoin d'internet.
-3. Garder le dossier `img` à côté de `TeyvatCalc.html`.
+1. Ouvre la [dernière version](https://github.com/Kazu1588/teyvat-calc/releases/latest) et télécharge **TeyvatCalc.exe** (rubrique « Assets »).
+2. Double-clique dessus. C'est tout.
 
-Autre possibilité : bouton vert **Code** > **Download ZIP** sur cette page (même contenu).
+Windows peut afficher « Windows a protégé votre ordinateur », car l'appli n'est pas signée. Si tu l'as bien téléchargée ici, clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
-Tes persos et tes teams enregistrés restent dans ton navigateur (export / import dans la page Paramètres).
+Il faut Windows 10 ou 11. L'appli utilise WebView2, déjà présent sur la plupart des PC.
+
+## Ta sauvegarde
+
+Tes persos et tes teams sont enregistrés sur ton PC, dans `Documents\TeyvatCalc`. Pour les passer sur un autre PC, exporte-les depuis la page Paramètres et dépose le fichier dans ce même dossier : l'appli le charge au lancement.
+
+Pour mettre à jour, remplace simplement **TeyvatCalc.exe** : ta sauvegarde est conservée.
 
 ## Avertissement
 
-Site de fans non officiel. Genshin Impact et ses ressources appartiennent à HoYoverse.
+Application de fans non officielle. Genshin Impact et ses ressources appartiennent à HoYoverse.
 Les données marquées **BETA** ne sont pas confirmées et peuvent changer.
